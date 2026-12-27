@@ -63,11 +63,11 @@ export default async function Home() {
       {/* Hero Section */}
       <section className="relative flex min-h-[85vh] items-center overflow-hidden bg-neutral-900">
         <Image
-          src="/images/treshatrendy-hero-copyspace-v2.png"
-          alt="Contemporary African Fashion"
+          src="/images/treshatrendy-hero-studio.jpg"
+          alt="A family in matching mustard Treshatrendy outfits laughing together at a studio photoshoot"
           fill
           priority
-          className="object-cover object-[62%_top] brightness-[0.85] md:object-[center_top]"
+          className="object-cover object-[74%_top] brightness-[0.85] md:object-[center_top]"
           sizes="100vw"
         />
         <div className="absolute inset-0 z-10 bg-gradient-to-r from-black/60 via-black/30 to-transparent" />
